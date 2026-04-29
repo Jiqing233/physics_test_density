@@ -1,0 +1,36 @@
+{
+  "videos": [
+    {
+      "name": "groundtruth",
+      "video_path": "/home/jwen/Documents/Github/physics_test_density/testing_data/Duck_Original.mp4"
+    },
+    {
+      "name": "sora",
+      "video_path": "/home/jwen/Documents/Github/physics_test_density/testing_data/Duck_Sora.mp4"
+    },
+    {
+      "name": "kling",
+      "video_path": "/home/jwen/Documents/Github/physics_test_density/testing_data/Duck_Kling.mp4"
+    },
+    {
+      "name": "veo",
+      "video_path": "/home/jwen/Documents/Github/physics_test_density/testing_data/Duck_Veo.mp4"
+    }
+  ],
+  "output_root": "Snapshot/Duck_Interactive",
+  "common_num_samples": 200,
+  "smoothing_window": 7,
+  "completed_videos": [
+    "groundtruth",
+    "sora",
+    "kling",
+    "veo"
+  ],
+  "notes": {
+    "tracking": "Per-video interactive multi-keyframe SAM2 tracking. Initial annotation on frame 0, then a Review UI lets you add keyframes on failing frames and re-propagate before saving.",
+    "time_normalization": "Each video is mapped from its own frame indices to [0,1] for comparison on the x-axis.",
+    "pixel_normalization": "Vertical position and depth are normalized by frame height.",
+    "derivative_units": "Velocity and acceleration are computed with respect to real time in seconds, giving frame-height / sec and frame-height / sec^2.",
+    "depth_sign": "Positive depth means centroid is below the annotated waterline because image y increases downward."
+  }
+}

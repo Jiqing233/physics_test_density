@@ -1,0 +1,21 @@
+{
+  "name": "kling",
+  "video_path": "/home/jwen/Documents/Github/physics_test_density/testing_data/WoodCube_Kling.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 24.0,
+  "frame_count": 241,
+  "keyframe_indices": [
+    0
+  ],
+  "waterline_frame_idx": 0,
+  "common_num_samples": 200,
+  "smoothing_window": 7,
+  "metric_notes": {
+    "normalized_time": "frame index mapped to [0,1]",
+    "normalized_y": "centroid y divided by frame height-1",
+    "vertical_velocity": "gradient of smoothed normalized y with respect to real time in seconds; units = frame-height / sec",
+    "vertical_acceleration": "gradient of vertical velocity with respect to real time in seconds; units = frame-height / sec^2",
+    "depth_relative_to_waterline": "(centroid_y - waterline_y) / frame_height; positive means below waterline if image y increases downward"
+  }
+}
